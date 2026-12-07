@@ -1,0 +1,15 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Local database and backups
+*.db
+*.db-journal
+*.db-wal
+*.db-shm
+*.sqbpro
+
+# Secrets
+.env
