@@ -4,6 +4,9 @@
 
 Обслуживает React-фронтенд из репозитория [Alexeyu89/renta](https://github.com/Alexeyu89/renta): авторизацию, каталог машин, брони и админ-проверки.
 
+**Живой API:** https://renta-api-diva.onrender.com  
+**Swagger:** https://renta-api-diva.onrender.com/docs
+
 > **Авторство.** Бэкенд написан автором проекта вручную. Фронтенд написан ИИ-ассистентом.
 
 ## Стек
