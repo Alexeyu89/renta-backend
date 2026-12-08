@@ -4,8 +4,8 @@
 
 Обслуживает React-фронтенд из репозитория [Alexeyu89/renta](https://github.com/Alexeyu89/renta): авторизацию, каталог машин, брони и админ-проверки.
 
-**Живой API:** https://renta-api-diva.onrender.com  
-**Swagger:** https://renta-api-diva.onrender.com/docs
+**Живой API:** https://alexeyu89.alwaysdata.net  
+**Swagger:** https://alexeyu89.alwaysdata.net/docs
 
 > **Авторство.** Бэкенд написан автором проекта вручную. Фронтенд написан ИИ-ассистентом.
 
@@ -39,6 +39,16 @@ python -m uvicorn main:app --reload
 - Каталог: `http://127.0.0.1:8000/api/cars`
 
 База `car_database.db` должна лежать рядом с `main.py`: путь к ней относительный.
+
+## Деплой на Alwaysdata
+
+Текущий хостинг: **Alwaysdata Free**, сайт `https://alexeyu89.alwaysdata.net`.
+
+- Python 3.13, виртуальное окружение `/home/alexeyu89/venv`;
+- приложение в `/home/alexeyu89/renta-backend`;
+- тип сайта: **Python WSGI**;
+- WSGI-файл `wsgi.py` оборачивает FastAPI через `a2wsgi`;
+- SQLite лежит на постоянном диске и не пропадает при перезапуске.
 
 ## Деплой на Render
 
